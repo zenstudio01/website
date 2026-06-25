@@ -11,7 +11,7 @@ export default function Navbar() {
           {/* Logo */}
           <div>
             <h1 className="text-2xl font-black text-gray-900">
-              Zen<span className="text-orange-500">Studio</span>
+              Zen<span className="text-orange-500">Studio</span><span className="text-gray-900">Build</span>
             </h1>
           </div>
 

@@ -23,10 +23,11 @@ export default function Footer() {
             </h2>
 
             <p className="text-slate-400 mt-5 leading-relaxed">
-              We create stunning digital experiences, modern websites,
-              mobile applications, branding solutions, and custom software
-              that help businesses grow.
-            </p>
+  Zen Studio Build is a technology company building innovative digital
+  platforms that connect people, businesses, and services. Through
+  products like Kaskazi and UNIT, we are transforming service delivery,
+  property management, and business operations across Africa.
+</p>
 
             <div className="flex gap-3 mt-6">
               <a
@@ -60,59 +61,53 @@ export default function Footer() {
           </div>
 
           {/* Quick Links */}
-          <div>
-            <h3 className="font-bold text-lg mb-5">
-              Quick Links
-            </h3>
+          <ul className="space-y-3 text-slate-400">
+  <li>
+    <a href="#" className="hover:text-orange-500 transition">
+      Home
+    </a>
+  </li>
 
-            <ul className="space-y-3 text-slate-400">
-              <li>
-                <a href="#" className="hover:text-orange-500 transition">
-                  Home
-                </a>
-              </li>
+  <li>
+    <a href="#" className="hover:text-orange-500 transition">
+      About ZenBuildStudio
+    </a>
+  </li>
 
-              <li>
-                <a href="#" className="hover:text-orange-500 transition">
-                  About Us
-                </a>
-              </li>
+  <li>
+    <a href="#" className="hover:text-orange-500 transition">
+      Kaskazi
+    </a>
+  </li>
 
-              <li>
-                <a href="#" className="hover:text-orange-500 transition">
-                  Services
-                </a>
-              </li>
+  <li>
+    <a href="#" className="hover:text-orange-500 transition">
+      UNIT
+    </a>
+  </li>
 
-              <li>
-                <a href="#" className="hover:text-orange-500 transition">
-                  Portfolio
-                </a>
-              </li>
+  <li>
+    <a href="#" className="hover:text-orange-500 transition">
+      Contact
+    </a>
+  </li>
+</ul>
 
-              <li>
-                <a href="#" className="hover:text-orange-500 transition">
-                  Contact
-                </a>
-              </li>
-            </ul>
-          </div>
+          {/* Platforms */}
+<div>
+  <h3 className="font-bold text-lg mb-5">
+    Our Platforms
+  </h3>
 
-          {/* Services */}
-          <div>
-            <h3 className="font-bold text-lg mb-5">
-              Services
-            </h3>
-
-            <ul className="space-y-3 text-slate-400">
-              <li>Web Development</li>
-              <li>Mobile App Development</li>
-              <li>UI/UX Design</li>
-              <li>Brand Identity</li>
-              <li>Digital Marketing</li>
-              <li>SEO Optimization</li>
-            </ul>
-          </div>
+  <ul className="space-y-3 text-slate-400">
+    <li>Kaskazi Marketplace</li>
+    <li>UNIT Property Management</li>
+    <li>Professional Services Network</li>
+    <li>Property Listings Marketplace</li>
+    <li>Maintenance & Repairs Ecosystem</li>
+    <li>Property Operations Management</li>
+  </ul>
+</div>
 
           {/* Contact */}
           <div>
@@ -155,13 +150,13 @@ export default function Footer() {
             {/* Newsletter */}
             <div className="mt-6">
               <h4 className="font-semibold mb-3">
-                Subscribe
+                  Stay Updated
               </h4>
 
               <div className="flex">
                 <input
                   type="email"
-                  placeholder="Your email"
+                  placeholder="Enter your email address"
                   className="flex-1 px-4 py-3 rounded-l-xl bg-slate-800 border border-slate-700 outline-none"
                 />
 
@@ -176,8 +171,8 @@ export default function Footer() {
         {/* Bottom Footer */}
         <div className="border-t border-slate-800 mt-14 pt-8 flex flex-col md:flex-row items-center justify-between gap-4">
           <p className="text-slate-500 text-sm">
-            © {new Date().getFullYear()} Zen Studio. All rights reserved.
-          </p>
+  © {new Date().getFullYear()} Zen Studio Build. All rights reserved.
+</p>
 
           <div className="flex gap-6 text-sm text-slate-500">
             <a href="#" className="hover:text-orange-500 transition">
