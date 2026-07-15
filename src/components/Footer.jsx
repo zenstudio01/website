@@ -19,7 +19,7 @@ export default function Footer() {
           {/* Company Info */}
           <div>
             <h2 className="text-3xl font-black">
-              Zen<span className="text-orange-500">Studio</span>
+               Zen<span className="text-orange-500">Studio</span><span>Build</span>
             </h2>
 
             <p className="text-slate-400 mt-5 leading-relaxed">
@@ -70,7 +70,7 @@ export default function Footer() {
 
   <li>
     <a href="#" className="hover:text-orange-500 transition">
-      About ZenBuildStudio
+      About Zen Studio Build
     </a>
   </li>
 
@@ -142,7 +142,7 @@ export default function Footer() {
                   className="text-orange-500"
                 />
                 <span>
-                  hello@zenstudio.co.ke
+                  support@zenstudiobuild.com
                 </span>
               </div>
             </div>
