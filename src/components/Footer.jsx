@@ -1,194 +1,149 @@
+import { Mail, Phone, MapPin } from "lucide-react";
+
 import {
-  FaFacebookF,
+  FaFacebook,
   FaInstagram,
-  FaLinkedinIn,
+  FaLinkedin,
   FaXTwitter,
 } from "react-icons/fa6";
-import {
-  Globe,
-  Mail,
-  Phone,
-  MapPin,
-} from "lucide-react";
 
-export default function Footer() {
-  return (
-    <footer className="bg-[#0F172A] text-white">
-      <div className="max-w-7xl mx-auto px-6 lg:px-10 py-16">
-        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-12">
-          {/* Company Info */}
-          <div>
-            <h2 className="text-3xl font-black">
-               Zen<span className="text-orange-500">Studio</span><span>Build</span>
-            </h2>
+export default function Footer(){
 
-            <p className="text-slate-400 mt-5 leading-relaxed">
-  Zen Studio Build is a technology company building innovative digital
-  platforms that connect people, businesses, and services. Through
-  products like Kaskazi and UNIT, we are transforming service delivery,
-  property management, and business operations across Africa.
+return(
+
+<footer className="bg-gray-950 text-white mt-2">
+
+<div className="max-w-7xl mx-auto px-6 py-20 grid md:grid-cols-4 gap-10">
+
+<div>
+
+<h2 className="text-3xl font-bold">
+
+<span className="text-green-500">ZEN</span>
+
+STUDIO
+
+<span className="text-red-500">BUILD</span>
+
+</h2>
+
+<p className="mt-4 text-gray-400">
+
+Building Kenya through innovative technology for construction, property management and employment.
+
 </p>
 
-            <div className="flex gap-3 mt-6">
-              <a
-                href="#"
-                className="bg-slate-800 hover:bg-orange-500 transition p-3 rounded-xl"
-              >
-               <FaFacebookF size={18} />
-              </a>
-
-              <a
-                href="#"
-                className="bg-slate-800 hover:bg-orange-500 transition p-3 rounded-xl"
-              >
-                <FaInstagram size={18} />
-              </a>
-
-              <a
-                href="#"
-                className="bg-slate-800 hover:bg-orange-500 transition p-3 rounded-xl"
-              >
-                <FaXTwitter size={18} />
-              </a>
-
-              <a
-                href="#"
-                className="bg-slate-800 hover:bg-orange-500 transition p-3 rounded-xl"
-              >
-                <FaLinkedinIn size={18} />
-              </a>
-            </div>
-          </div>
-
-          {/* Quick Links */}
-          <ul className="space-y-3 text-slate-400">
-  <li>
-    <a href="#" className="hover:text-orange-500 transition">
-      Home
-    </a>
-  </li>
-
-  <li>
-    <a href="#" className="hover:text-orange-500 transition">
-      About Zen Studio Build
-    </a>
-  </li>
-
-  <li>
-    <a href="#" className="hover:text-orange-500 transition">
-      Kaskazi
-    </a>
-  </li>
-
-  <li>
-    <a href="#" className="hover:text-orange-500 transition">
-      UNIT
-    </a>
-  </li>
-
-  <li>
-    <a href="#" className="hover:text-orange-500 transition">
-      Contact
-    </a>
-  </li>
-</ul>
-
-          {/* Platforms */}
-<div>
-  <h3 className="font-bold text-lg mb-5">
-    Our Platforms
-  </h3>
-
-  <ul className="space-y-3 text-slate-400">
-    <li>Kaskazi Marketplace</li>
-    <li>UNIT Property Management</li>
-    <li>Professional Services Network</li>
-    <li>Property Listings Marketplace</li>
-    <li>Maintenance & Repairs Ecosystem</li>
-    <li>Property Operations Management</li>
-  </ul>
 </div>
 
-          {/* Contact */}
-          <div>
-            <h3 className="font-bold text-lg mb-5">
-              Contact Us
-            </h3>
+<div>
 
-            <div className="space-y-4 text-slate-400">
-              <div className="flex items-start gap-3">
-                <MapPin
-                  size={18}
-                  className="text-orange-500 mt-1"
-                />
-                <span>
-                  Nairobi, Kenya
-                </span>
-              </div>
+<h3 className="font-semibold mb-5">
 
-              <div className="flex items-center gap-3">
-                <Phone
-                  size={18}
-                  className="text-orange-500"
-                />
-                <span>
-                  +254 700 000 000
-                </span>
-              </div>
+Products
 
-              <div className="flex items-center gap-3">
-                <Mail
-                  size={18}
-                  className="text-orange-500"
-                />
-                <span>
-                  support@zenstudiobuild.com
-                </span>
-              </div>
-            </div>
+</h3>
 
-            {/* Newsletter */}
-            <div className="mt-6">
-              <h4 className="font-semibold mb-3">
-                  Stay Updated
-              </h4>
+<ul className="space-y-3 text-gray-400">
 
-              <div className="flex">
-                <input
-                  type="email"
-                  placeholder="Enter your email address"
-                  className="flex-1 px-4 py-3 rounded-l-xl bg-slate-800 border border-slate-700 outline-none"
-                />
+<li>UNIT</li>
 
-                <button className="bg-orange-500 hover:bg-orange-600 px-5 rounded-r-xl font-semibold transition">
-                  Join
-                </button>
-              </div>
-            </div>
-          </div>
-        </div>
+<li>KASKAZI</li>
 
-        {/* Bottom Footer */}
-        <div className="border-t border-slate-800 mt-14 pt-8 flex flex-col md:flex-row items-center justify-between gap-4">
-          <p className="text-slate-500 text-sm">
-  © {new Date().getFullYear()} Zen Studio Build. All rights reserved.
+</ul>
+
+</div>
+
+<div>
+
+<h3 className="font-semibold mb-5">
+
+Company
+
+</h3>
+
+<ul className="space-y-3 text-gray-400">
+
+<li>About</li>
+
+<li>Services</li>
+
+<li>Careers</li>
+
+<li>Contact</li>
+
+</ul>
+
+</div>
+
+<div>
+
+<h3 className="font-semibold mb-5">
+
+Contact
+
+</h3>
+
+<div className="space-y-4 text-gray-400">
+
+<div className="flex gap-2">
+
+<Phone size={18}/>
+
++254 XXX XXX XXX
+
+</div>
+
+<div className="flex gap-2">
+
+<Mail size={18}/>
+
+info@zenstudiobuild.com
+
+</div>
+
+<div className="flex gap-2">
+
+<MapPin size={18}/>
+
+Kenya
+
+</div>
+
+<div className="flex gap-4 mt-5">
+  <FaFacebook className="text-xl hover:text-green-500 cursor-pointer transition" />
+  <FaInstagram className="text-xl hover:text-green-500 cursor-pointer transition" />
+  <FaLinkedin className="text-xl hover:text-green-500 cursor-pointer transition" />
+  <FaXTwitter className="text-xl hover:text-green-500 cursor-pointer transition" />
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<div className="border-t border-gray-800">
+
+<div className="max-w-7xl mx-auto py-6 px-6 flex justify-between">
+
+<p className="text-gray-500">
+
+© 2026 Zen Studio Build. All Rights Reserved.
+
 </p>
 
-          <div className="flex gap-6 text-sm text-slate-500">
-            <a href="#" className="hover:text-orange-500 transition">
-              Privacy Policy
-            </a>
+<p className="text-gray-500">
 
-            <a href="#" className="hover:text-orange-500 transition">
-              Terms of Service
-            </a>
+Building Kenya Through Technology.
 
-            <a href="#" className="hover:text-orange-500 transition">
-              Cookies Policy
-            </a>
-          </div>
-        </div>
-      </div>
-    </footer>
-  );
+</p>
+
+</div>
+
+</div>
+
+</footer>
+
+)
+
 }

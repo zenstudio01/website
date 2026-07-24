@@ -1,75 +1,53 @@
-import { useState } from "react";
-import { Menu, X } from "lucide-react";
+import { Menu } from "lucide-react";
 
-export default function Navbar() {
-  const [isOpen, setIsOpen] = useState(false);
-
+export default function Header() {
   return (
-    <nav className="fixed top-0 left-0 w-full z-50 bg-white/90 backdrop-blur-md border-b border-gray-100">
-      <div className="max-w-7xl mx-auto px-6 lg:px-10">
-        <div className="flex items-center justify-between h-20">
-          {/* Logo */}
+    <header className="fixed top-0 left-0 w-full bg-white/90 backdrop-blur-md shadow-sm z-50">
+
+      <div className="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+
+        <div className="flex items-center gap-3">
+
+          {/* <img
+            src="/logo.png"
+            className="w-14"
+          /> */}
+
           <div>
-            <h1 className="text-2xl font-black text-gray-900">
-              Zen<span className="text-orange-500">Studio</span><span className="text-gray-900">Build</span>
+
+            <h1 className="font-bold text-2xl">
+              <span className="text-green-700">ZEN</span>{" "}
+              STUDIO <span className="text-red-600">BUILD</span>
             </h1>
+
+            <p className="text-sm text-green-600">
+              Building Kenya
+            </p>
+
           </div>
 
-          {/* Desktop Menu */}
-          <div className="hidden md:flex items-center gap-8">
-            <a href="#" className="font-medium text-gray-600 hover:text-black">
-              Home
-            </a>
-
-            <a href="#" className="font-medium text-gray-600 hover:text-black">
-              About
-            </a>
-
-            <a href="#" className="font-medium text-gray-600 hover:text-black">
-              Services
-            </a>
-
-            <a href="#" className="font-medium text-gray-600 hover:text-black">
-              Portfolio
-            </a>
-
-            <a href="#" className="font-medium text-gray-600 hover:text-black">
-              Contact
-            </a>
-
-            <button className="bg-orange-500 hover:bg-orange-600 text-white px-6 py-3 rounded-xl font-semibold transition">
-              Let's Talk
-            </button>
-          </div>
-
-          {/* Mobile Menu Button */}
-          <button
-            className="md:hidden"
-            onClick={() => setIsOpen(!isOpen)}
-          >
-            {isOpen ? (
-              <X size={28} />
-            ) : (
-              <Menu size={28} />
-            )}
-          </button>
         </div>
 
-        {/* Mobile Menu */}
-        {isOpen && (
-          <div className="md:hidden pb-6 flex flex-col gap-5">
-            <a href="#">Home</a>
-            <a href="#">About</a>
-            <a href="#">Services</a>
-            <a href="#">Portfolio</a>
-            <a href="#">Contact</a>
+        <nav className="hidden md:flex gap-8">
 
-            <button className="bg-orange-500 text-white py-3 rounded-xl font-semibold">
-              Let's Talk
-            </button>
-          </div>
-        )}
+          <a href="#">Home</a>
+
+          <a href="#about">About</a>
+
+          <a href="#products">Products</a>
+
+          <a href="#services">Services</a>
+
+          <a href="#contact">Contact</a>
+
+        </nav>
+
+        <button className="bg-green-700 hover:bg-green-800 text-white px-6 py-3 rounded-full">
+          Get Started
+        </button>
+
       </div>
-    </nav>
+
+    </header>
   );
 }
