@@ -179,7 +179,7 @@ export default function ContactBanner() {
                     </p>
 
                     <h4 className="font-semibold text-white">
-                      +254 700 000 000
+                      +254 729 746 333
                     </h4>
                   </div>
                 </motion.div>
@@ -201,7 +201,7 @@ export default function ContactBanner() {
                     </p>
 
                     <h4 className="break-all font-semibold text-white">
-                      info@canianbuild.co.ke
+                      info@canianbuild.com
                     </h4>
                   </div>
                 </motion.div>

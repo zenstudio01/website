@@ -135,7 +135,7 @@ export default function Footer() {
               </div>
 
               <span className="pt-1">
-                +254 XXX XXX XXX
+                +254 729 746 333
               </span>
             </div>
 
