@@ -1,4 +1,5 @@
 import { motion } from "framer-motion";
+
 import {
   Quote,
   Star,
@@ -14,6 +15,7 @@ const testimonials = [
     message:
       "UNIT has transformed how we manage our construction projects. Everything from contractors to payments is organized in one place.",
   },
+
   {
     name: "Faith Wanjiru",
     role: "Civil Engineer",
@@ -22,6 +24,7 @@ const testimonials = [
     message:
       "KASKAZI helped me secure multiple verified construction projects within weeks. The platform is simple, transparent and trustworthy.",
   },
+
   {
     name: "Peter Ochieng",
     role: "Building Contractor",
@@ -30,6 +33,7 @@ const testimonials = [
     message:
       "Finding qualified workers used to take days. With KASKAZI I can hire verified professionals in minutes.",
   },
+
   {
     name: "Mercy Akinyi",
     role: "Property Manager",
@@ -38,6 +42,7 @@ const testimonials = [
     message:
       "UNIT gives us complete visibility over maintenance requests, budgets and tenant communication. It's become an essential tool.",
   },
+
   {
     name: "Brian Kiptoo",
     role: "Construction Supplier",
@@ -46,24 +51,28 @@ const testimonials = [
     message:
       "Our business receives more qualified leads because contractors can easily discover our products through the ecosystem.",
   },
+
   {
     name: "Sarah Njeri",
     role: "Architect",
     image:
       "https://randomuser.me/api/portraits/women/21.jpg",
     message:
-      "Zen Studio Build is creating exactly what Kenya's construction industry has been missing—a connected digital ecosystem.",
+      "Canian Build Kenya Ltd is creating exactly what Kenya's construction industry has been missing—a connected digital ecosystem.",
   },
 ];
 
 export default function Testimonials() {
   return (
-    <section className="relative overflow-hidden bg-gradient-to-b from-green-50/30 via-white to-green-50/20 py-28">
+    <section
+      id="testimonials"
+      className="relative overflow-hidden bg-gradient-to-b from-slate-50 via-white to-slate-50 py-28"
+    >
 
-      {/* Background */}
+      {/* ================= BACKGROUND ================= */}
+      <div className="pointer-events-none absolute inset-0 overflow-hidden">
 
-      <div className="absolute inset-0 overflow-hidden">
-
+        {/* Navy glow */}
         <motion.div
           animate={{
             x: [0, 80, 0],
@@ -74,9 +83,10 @@ export default function Testimonials() {
             repeat: Infinity,
             ease: "easeInOut",
           }}
-          className="absolute left-0 top-20 h-80 w-80 rounded-full bg-green-200/30 blur-3xl"
+          className="absolute -left-20 top-20 h-80 w-80 rounded-full bg-[#172B4D]/10 blur-3xl"
         />
 
+        {/* Orange glow */}
         <motion.div
           animate={{
             x: [0, -100, 0],
@@ -87,50 +97,84 @@ export default function Testimonials() {
             repeat: Infinity,
             ease: "easeInOut",
           }}
-          className="absolute bottom-0 right-0 h-[420px] w-[420px] rounded-full bg-orange-200/30 blur-3xl"
+          className="absolute -right-20 bottom-0 h-[420px] w-[420px] rounded-full bg-[#E47C25]/10 blur-3xl"
         />
+
+        {/* Decorative circles */}
+        <div className="absolute right-10 top-24 hidden h-60 w-60 rounded-full border border-[#172B4D]/10 lg:block" />
+
+        <div className="absolute right-20 top-34 hidden h-40 w-40 rounded-full border border-[#E47C25]/10 lg:block" />
 
       </div>
 
+      {/* ================= CONTENT ================= */}
       <div className="relative z-10 mx-auto max-w-7xl px-6 lg:px-10">
 
-        {/* Heading */}
-
+        {/* ================= HEADING ================= */}
         <motion.div
-          initial={{ opacity: 0, y: 40 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
+          initial={{
+            opacity: 0,
+            y: 40,
+          }}
+          whileInView={{
+            opacity: 1,
+            y: 0,
+          }}
+          viewport={{
+            once: true,
+          }}
+          transition={{
+            duration: 0.7,
+          }}
           className="text-center"
         >
-          <p className="font-semibold uppercase tracking-widest text-green-700">
-            Testimonials
-          </p>
 
-          <h2 className="mt-4 text-5xl font-black lg:text-6xl">
+          {/* Eyebrow */}
+          <div className="flex items-center justify-center gap-3">
+
+            <span className="h-[2px] w-10 bg-[#E47C25]" />
+
+            <p className="text-sm font-bold uppercase tracking-[0.25em] text-[#E47C25]">
+              Testimonials
+            </p>
+
+            <span className="h-[2px] w-10 bg-[#E47C25]" />
+
+          </div>
+
+          {/* Heading */}
+          <h2 className="mt-5 text-5xl font-black leading-tight tracking-tight text-[#172B4D] lg:text-6xl">
+
             What Our{" "}
-            <span className="bg-gradient-to-r from-green-700 to-green-500 bg-clip-text text-transparent">
+
+            <span className="bg-gradient-to-r from-[#172B4D] via-[#243B64] to-[#E47C25] bg-clip-text text-transparent">
               Clients Say
             </span>
+
           </h2>
 
+          {/* Description */}
           <p className="mx-auto mt-6 max-w-3xl text-lg leading-8 text-gray-600">
             Trusted by professionals across Kenya's construction and
             property management industries.
           </p>
 
-          {/* Rating */}
+          {/* ================= RATING ================= */}
+          <div className="mt-8 flex items-center justify-center gap-2">
 
-          <div className="mt-8 flex justify-center items-center gap-2">
+            <div className="flex gap-1">
 
-            {[1,2,3,4,5].map((star)=>(
-              <Star
-                key={star}
-                size={24}
-                className="fill-yellow-400 text-yellow-400"
-              />
-            ))}
+              {[1, 2, 3, 4, 5].map((star) => (
+                <Star
+                  key={star}
+                  size={21}
+                  className="fill-[#E47C25] text-[#E47C25]"
+                />
+              ))}
 
-            <span className="ml-3 text-xl font-bold">
+            </div>
+
+            <span className="ml-3 text-xl font-black text-[#172B4D]">
               5.0
             </span>
 
@@ -142,89 +186,148 @@ export default function Testimonials() {
 
         </motion.div>
 
-        {/* Featured Quote */}
-
+        {/* ================= FEATURED QUOTE ================= */}
         <motion.div
-          initial={{ opacity: 0, scale: .95 }}
-          whileInView={{ opacity: 1, scale: 1 }}
-          viewport={{ once: true }}
-          className="mt-16 rounded-[35px] bg-gradient-to-r from-green-700 to-green-600 p-12 text-center text-white shadow-2xl"
+          initial={{
+            opacity: 0,
+            scale: 0.95,
+          }}
+          whileInView={{
+            opacity: 1,
+            scale: 1,
+          }}
+          viewport={{
+            once: true,
+          }}
+          transition={{
+            duration: 0.8,
+          }}
+          className="relative mt-16 overflow-hidden rounded-[35px] bg-[#172B4D] p-10 text-center text-white shadow-2xl lg:p-14"
         >
 
-          <Quote className="mx-auto mb-6 h-14 w-14 text-green-200" />
+          {/* Decorative circles */}
+          <div className="absolute -right-20 -top-24 h-72 w-72 rounded-full border-[45px] border-white/5" />
 
-          <p className="mx-auto max-w-4xl text-2xl italic leading-10">
+          <div className="absolute -bottom-20 -left-20 h-64 w-64 rounded-full border border-[#E47C25]/20" />
+
+          {/* Orange accent */}
+          <div className="absolute left-0 top-0 h-full w-1.5 bg-[#E47C25]" />
+
+          {/* Quote icon */}
+          <div className="relative z-10 mx-auto mb-6 flex h-16 w-16 items-center justify-center rounded-2xl bg-white/10">
+            <Quote className="h-8 w-8 text-[#E47C25]" />
+          </div>
+
+          {/* Quote */}
+          <p className="relative z-10 mx-auto max-w-4xl text-xl leading-9 text-slate-200 lg:text-2xl lg:leading-10">
+
             "UNIT and KASKAZI are transforming how Kenya's construction
             industry collaborates. From hiring verified professionals to
             managing projects, everything becomes faster, safer and more
             transparent."
+
           </p>
 
-          <h3 className="mt-8 text-2xl font-bold">
-            Zen Studio Build Community
-          </h3>
+          {/* Attribution */}
+          <div className="relative z-10 mt-8">
+
+            <div className="mx-auto mb-4 h-1 w-10 rounded-full bg-[#E47C25]" />
+
+            <h3 className="text-xl font-black">
+              Canian Build Kenya Ltd Community
+            </h3>
+
+          </div>
 
         </motion.div>
 
-        {/* Testimonials */}
-
+        {/* ================= TESTIMONIAL CARDS ================= */}
         <div className="mt-20 grid gap-8 md:grid-cols-2 xl:grid-cols-3">
 
-          {testimonials.map((item, index)=>(
+          {testimonials.map((item, index) => (
 
             <motion.div
               key={item.name}
               initial={{
-                opacity:0,
-                y:50,
+                opacity: 0,
+                y: 50,
               }}
               whileInView={{
-                opacity:1,
-                y:0,
+                opacity: 1,
+                y: 0,
               }}
-              viewport={{once:true}}
+              viewport={{
+                once: true,
+              }}
               transition={{
-                delay:index*.08,
+                delay: index * 0.08,
+                duration: 0.6,
               }}
               whileHover={{
-                y:-10,
+                y: -10,
               }}
-              className="rounded-[32px] border border-white/60 bg-white/80 p-8 shadow-xl backdrop-blur-xl"
+              className="group relative overflow-hidden rounded-[32px] border border-gray-200/80 bg-white p-8 shadow-lg transition-all duration-500 hover:shadow-2xl"
             >
 
-              <Quote className="text-green-600 mb-6"/>
+              {/* Orange top accent */}
+              <div className="absolute left-0 top-0 h-1 w-0 bg-[#E47C25] transition-all duration-500 group-hover:w-full" />
 
-              <p className="leading-8 text-gray-600">
+              {/* Quote */}
+              <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-[#172B4D]/10 transition duration-500 group-hover:bg-[#172B4D]">
+                <Quote
+                  size={22}
+                  className="text-[#172B4D] transition group-hover:text-white"
+                />
+              </div>
+
+              {/* Message */}
+              <p className="mt-6 leading-8 text-gray-600">
                 {item.message}
               </p>
 
-              <div className="mt-8 flex">
+              {/* Stars */}
+              <div className="mt-8 flex gap-1">
 
-                {[1,2,3,4,5].map((star)=>(
+                {[1, 2, 3, 4, 5].map((star) => (
                   <Star
                     key={star}
-                    size={18}
-                    className="fill-yellow-400 text-yellow-400"
+                    size={17}
+                    className="fill-[#E47C25] text-[#E47C25]"
                   />
                 ))}
 
               </div>
 
-              <div className="mt-8 flex items-center gap-4">
+              {/* Divider */}
+              <div className="my-7 h-px bg-gray-100" />
 
-                <img
-                  src={item.image}
-                  alt={item.name}
-                  className="h-16 w-16 rounded-full object-cover"
-                />
+              {/* User */}
+              <div className="flex items-center gap-4">
+
+                <div className="relative">
+
+                  <img
+                    src={item.image}
+                    alt={item.name}
+                    className="h-14 w-14 rounded-full border-2 border-white object-cover shadow-md"
+                  />
+
+                  {/* Verified badge */}
+                  <div className="absolute -bottom-1 -right-1 flex h-5 w-5 items-center justify-center rounded-full bg-[#E47C25] text-white">
+                    <span className="text-[10px] font-black">
+                      ✓
+                    </span>
+                  </div>
+
+                </div>
 
                 <div>
 
-                  <h4 className="font-bold text-lg">
+                  <h4 className="text-lg font-bold text-[#172B4D]">
                     {item.name}
                   </h4>
 
-                  <p className="text-gray-500">
+                  <p className="text-sm text-gray-500">
                     {item.role}
                   </p>
 
@@ -238,37 +341,70 @@ export default function Testimonials() {
 
         </div>
 
-        {/* Bottom CTA */}
-
+        {/* ================= BOTTOM CTA ================= */}
         <motion.div
-          initial={{opacity:0}}
-          whileInView={{opacity:1}}
-          viewport={{once:true}}
+          initial={{
+            opacity: 0,
+            y: 30,
+          }}
+          whileInView={{
+            opacity: 1,
+            y: 0,
+          }}
+          viewport={{
+            once: true,
+          }}
+          transition={{
+            duration: 0.7,
+          }}
           className="mt-20 text-center"
         >
 
-          <h3 className="text-3xl font-black">
-            Ready to Join Our Growing Community?
-          </h3>
+          <div className="mx-auto max-w-3xl">
 
-          <p className="mx-auto mt-4 max-w-2xl text-gray-600">
-            Whether you're managing properties, looking for skilled
-            professionals or growing your construction business,
-            Zen Studio Build has a platform designed for you.
-          </p>
+            <div className="flex items-center justify-center gap-3">
 
-          <motion.button
-            whileHover={{
-              scale:1.05,
-            }}
-            whileTap={{
-              scale:.95,
-            }}
-            className="mt-10 inline-flex items-center gap-2 rounded-2xl bg-gradient-to-r from-green-700 to-green-600 px-8 py-4 font-semibold text-white shadow-xl"
-          >
-            Get Started
-            <ArrowRight size={18}/>
-          </motion.button>
+              <span className="h-[2px] w-8 bg-[#E47C25]" />
+
+              <span className="text-sm font-bold uppercase tracking-[0.2em] text-[#E47C25]">
+                Join the Ecosystem
+              </span>
+
+              <span className="h-[2px] w-8 bg-[#E47C25]" />
+
+            </div>
+
+            <h3 className="mt-5 text-3xl font-black text-[#172B4D] lg:text-4xl">
+              Ready to Join Our Growing Community?
+            </h3>
+
+            <p className="mx-auto mt-4 max-w-2xl leading-7 text-gray-600">
+              Whether you're managing properties, looking for skilled
+              professionals or growing your construction business,
+              Canian Build Kenya Ltd has a platform designed for you.
+            </p>
+
+            <motion.button
+              whileHover={{
+                scale: 1.05,
+                y: -2,
+              }}
+              whileTap={{
+                scale: 0.95,
+              }}
+              className="group mt-10 inline-flex items-center gap-3 rounded-2xl bg-[#172B4D] px-8 py-4 font-bold text-white shadow-xl transition hover:bg-[#E47C25]"
+            >
+
+              Get Started
+
+              <ArrowRight
+                size={18}
+                className="transition-transform group-hover:translate-x-1"
+              />
+
+            </motion.button>
+
+          </div>
 
         </motion.div>
 
