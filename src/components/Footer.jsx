@@ -129,7 +129,7 @@ export default function Footer() {
                 {/* Account Deletion */}
                 <li>
                   <a
-                    href="/kaskazi-privacy-policy#delete"
+                    href="/kaskazi-privacy-policy/#delete"
                     className="group flex items-center gap-2.5 text-sm text-slate-400 transition-colors duration-200 hover:text-[#E47C25]"
                   >
                     <Trash2
