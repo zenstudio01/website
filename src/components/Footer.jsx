@@ -67,6 +67,75 @@ export default function Footer() {
                   className="opacity-0 transition group-hover:translate-x-1 group-hover:opacity-100"
                 />
               </a>
+
+              {/* Kaskazi Legal Links */}
+              <ul className="mt-4 space-y-4 border-l border-white/10 pl-4">
+
+                {/* Privacy Policy */}
+                <li>
+                  <Link
+                    to="/unit-privacy-policy"
+                    className="group flex items-center gap-2.5 text-sm text-slate-400 transition-colors duration-200 hover:text-[#E47C25]"
+                  >
+                    <ShieldCheck
+                      size={16}
+                      className="shrink-0"
+                    />
+
+                    <span>Privacy Policy</span>
+
+                    <ArrowUpRight
+                      size={13}
+                      className="ml-auto opacity-0 transition group-hover:opacity-100"
+                    />
+                  </Link>
+                </li>
+
+                {/* Terms of Service */}
+                <li>
+                  <Link
+                    to="/unit-terms-of-service"
+                    className="group flex items-center gap-2.5 text-sm text-slate-400 transition-colors duration-200 hover:text-[#E47C25]"
+                  >
+                    <FileText
+                      size={16}
+                      className="shrink-0"
+                    />
+
+                    <span>Terms of Service</span>
+
+                    <ArrowUpRight
+                      size={13}
+                      className="ml-auto opacity-0 transition group-hover:opacity-100"
+                    />
+                  </Link>
+                </li>
+
+                {/* Account Deletion */}
+                <li>
+                  <a
+                    href="/unit-privacy-policy/#delete"
+                    className="group flex items-center gap-2.5 text-sm text-slate-400 transition-colors duration-200 hover:text-[#E47C25]"
+                  >
+                    <Trash2
+                      size={16}
+                      className="shrink-0"
+                    />
+
+                    <span>Delete Account</span>
+
+                    <ArrowUpRight
+                      size={13}
+                      className="ml-auto opacity-0 transition group-hover:opacity-100"
+                    />
+                  </a>
+                </li>
+
+              </ul>
+
+
+
+
             </li>
 
             {/* KASKAZI */}
