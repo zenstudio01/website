@@ -146,7 +146,7 @@ export default function Footer() {
               </div>
 
               <span className="break-all pt-1">
-                info@canianbuild.com
+                info@canianbuildkenya.com
               </span>
             </div>
 

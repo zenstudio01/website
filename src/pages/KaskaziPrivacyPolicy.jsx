@@ -319,7 +319,7 @@ export default function KaskaziPrivacyPolicy() {
         href="mailto:info@canianbuild.com"
         className="font-semibold text-emerald-700 hover:text-emerald-900 underline break-all"
       >
-        info@canianbuild.com
+        info@canianbuildkenya.com
       </a>{" "}
       with your full name and registered email address or phone
       number. We will process your request within{" "}
