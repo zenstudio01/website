@@ -12,7 +12,8 @@ import {
   ShieldCheck,
   Trash2,
   Printer,
-  UserRound
+  UserRound,
+  AlertCircle,
 } from "lucide-react";
 import { useState } from "react";
 
@@ -279,6 +280,87 @@ export default function KaskaziPrivacyPolicy() {
                 </section>
               );
             })}
+
+            {/* delete */}
+            {/* Delete Account Section */}
+<section
+  id="delete"
+  className="scroll-mt-24 bg-white rounded-3xl border border-slate-200 p-6 md:p-8 mt-6 shadow-sm"
+>
+  <div className="flex items-center gap-4 mb-6">
+    <div className="w-12 h-12 rounded-2xl bg-red-50 flex items-center justify-center shrink-0">
+      <Trash2 size={24} className="text-red-600" />
+    </div>
+
+    <div>
+      <h2 className="text-xl md:text-2xl font-bold text-emerald-950">
+        Delete Account
+      </h2>
+
+      <p className="text-sm text-slate-500 mt-1">
+        Manage your account and personal information.
+      </p>
+    </div>
+  </div>
+
+  <div className="space-y-5 text-sm md:text-base text-slate-600 leading-relaxed">
+    <p>
+      You can delete your Kaskazi account directly from within
+      the app. Navigate to your profile settings and tap the{" "}
+      <strong className="text-slate-800">Delete Account</strong>{" "}
+      button. You will be asked to confirm your decision before
+      your account and associated personal data are permanently
+      deleted, subject to applicable data retention requirements.
+    </p>
+
+    <p>
+      Alternatively, you may request account deletion by emailing{" "}
+      <a
+        href="mailto:info@canianbuild.com"
+        className="font-semibold text-emerald-700 hover:text-emerald-900 underline break-all"
+      >
+        info@canianbuild.com
+      </a>{" "}
+      with your full name and registered email address or phone
+      number. We will process your request within{" "}
+      <strong className="text-slate-800">7 working days.</strong>
+    </p>
+
+    {/* Data Retention Notice */}
+    <div className="bg-amber-50 border border-amber-200 rounded-2xl p-4 md:p-5">
+      <div className="flex items-center gap-2 mb-2">
+        <AlertCircle
+          size={20}
+          className="text-amber-600 shrink-0"
+        />
+
+        <h3 className="font-semibold text-amber-900">
+          Data Retention Notice
+        </h3>
+      </div>
+
+      <p className="text-sm text-amber-800 leading-relaxed">
+        Some information, including transaction records, booking
+        history, and dispute records, may be retained where
+        required by law or for legitimate business purposes,
+        such as fraud prevention, financial reporting, and
+        resolving outstanding disputes, in accordance with
+        Kenya's Data Protection Act, 2019.
+      </p>
+    </div>
+
+    {/* Request Account Deletion Button */}
+    <a
+      href="mailto:info@canianbuild.com?subject=Kaskazi%20Account%20Deletion%20Request"
+      className="inline-flex items-center justify-center gap-2 bg-red-600 hover:bg-red-700 text-white font-semibold px-6 py-3 rounded-xl transition-colors duration-200 w-full sm:w-auto"
+    >
+      <Trash2 size={18} />
+      Request Account Deletion
+    </a>
+  </div>
+</section>
+
+
             <section id="privacy-contact" className="mt-8 scroll-mt-6 rounded-2xl bg-emerald-950 p-6 text-white print:border print:bg-white print:text-black">
               <h2 className="flex items-center gap-3 text-xl font-bold"><Mail size={24} aria-hidden="true" /> Privacy questions?</h2>
               <p className="mt-3 leading-7 text-emerald-100 print:text-black">Contact our support team to ask about your personal information or request a correction or deletion.</p>
