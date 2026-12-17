@@ -1,4 +1,14 @@
-import { Mail, Phone, MapPin, ArrowUpRight } from "lucide-react";
+import {
+  Mail,
+  Phone,
+  MapPin,
+  ArrowUpRight,
+  ShieldCheck,
+  FileText,
+  Trash2,
+} from "lucide-react";
+
+import { Link } from "react-router-dom";
 
 import {
   FaFacebook,
@@ -10,11 +20,10 @@ import {
 export default function Footer() {
   return (
     <footer className="mt-2 bg-[#172B4D] text-white">
-
       {/* Main Footer */}
       <div className="mx-auto grid max-w-7xl gap-12 px-6 py-20 md:grid-cols-2 lg:grid-cols-4 lg:px-10">
 
-        {/* Company */}
+        {/* Company Branding */}
         <div className="lg:pr-6">
           <div className="flex items-center gap-1 text-3xl font-black tracking-tight">
             <span className="text-white">CANIAN</span>
@@ -44,10 +53,11 @@ export default function Footer() {
             Products
           </h3>
 
-          <ul className="space-y-4">
+          <ul className="space-y-5">
+            {/* UNIT */}
             <li>
               <a
-                href="#products"
+                href="/#products"
                 className="group flex items-center justify-between text-slate-300 transition hover:text-[#E47C25]"
               >
                 <span className="font-medium">UNIT</span>
@@ -59,9 +69,10 @@ export default function Footer() {
               </a>
             </li>
 
+            {/* KASKAZI */}
             <li>
               <a
-                href="#products"
+                href="/#products"
                 className="group flex items-center justify-between text-slate-300 transition hover:text-[#E47C25]"
               >
                 <span className="font-medium">KASKAZI</span>
@@ -71,6 +82,71 @@ export default function Footer() {
                   className="opacity-0 transition group-hover:translate-x-1 group-hover:opacity-100"
                 />
               </a>
+
+              {/* Kaskazi Legal Links */}
+              <ul className="mt-4 space-y-4 border-l border-white/10 pl-4">
+
+                {/* Privacy Policy */}
+                <li>
+                  <Link
+                    to="/kaskazi-privacy-policy"
+                    className="group flex items-center gap-2.5 text-sm text-slate-400 transition-colors duration-200 hover:text-[#E47C25]"
+                  >
+                    <ShieldCheck
+                      size={16}
+                      className="shrink-0"
+                    />
+
+                    <span>Privacy Policy</span>
+
+                    <ArrowUpRight
+                      size={13}
+                      className="ml-auto opacity-0 transition group-hover:opacity-100"
+                    />
+                  </Link>
+                </li>
+
+                {/* Terms of Service */}
+                <li>
+                  <Link
+                    to="/kaskazi-terms-of-service"
+                    className="group flex items-center gap-2.5 text-sm text-slate-400 transition-colors duration-200 hover:text-[#E47C25]"
+                  >
+                    <FileText
+                      size={16}
+                      className="shrink-0"
+                    />
+
+                    <span>Terms of Service</span>
+
+                    <ArrowUpRight
+                      size={13}
+                      className="ml-auto opacity-0 transition group-hover:opacity-100"
+                    />
+                  </Link>
+                </li>
+
+                {/* Account Deletion */}
+                <li>
+                  <a
+                    href="/kaskazi-privacy-policy#delete"
+                    className="group flex items-center gap-2.5 text-sm text-slate-400 transition-colors duration-200 hover:text-[#E47C25]"
+                  >
+                    <Trash2
+                      size={16}
+                      className="shrink-0"
+                    />
+
+                    <span>Delete Account</span>
+
+                    <ArrowUpRight
+                      size={13}
+                      className="ml-auto opacity-0 transition group-hover:opacity-100"
+                    />
+                  </a>
+                </li>
+
+              </ul>
             </li>
           </ul>
         </div>
@@ -84,7 +160,7 @@ export default function Footer() {
           <ul className="space-y-4 text-slate-300">
             <li>
               <a
-                href="#about"
+                href="/#about"
                 className="transition hover:text-[#E47C25]"
               >
                 About
@@ -93,7 +169,7 @@ export default function Footer() {
 
             <li>
               <a
-                href="#services"
+                href="/#services"
                 className="transition hover:text-[#E47C25]"
               >
                 Services
@@ -111,7 +187,7 @@ export default function Footer() {
 
             <li>
               <a
-                href="#contact"
+                href="/#contact"
                 className="transition hover:text-[#E47C25]"
               >
                 Contact
@@ -134,9 +210,12 @@ export default function Footer() {
                 <Phone size={17} />
               </div>
 
-              <span className="pt-1">
+              <a
+                href="tel:+254729746333"
+                className="pt-1 transition hover:text-[#E47C25]"
+              >
                 +254 729 746 333
-              </span>
+              </a>
             </div>
 
             {/* Email */}
@@ -145,9 +224,12 @@ export default function Footer() {
                 <Mail size={17} />
               </div>
 
-              <span className="break-all pt-1">
+              <a
+                href="mailto:info@canianbuildkenya.com"
+                className="break-all pt-1 transition hover:text-[#E47C25]"
+              >
                 info@canianbuildkenya.com
-              </span>
+              </a>
             </div>
 
             {/* Location */}
@@ -204,7 +286,7 @@ export default function Footer() {
         <div className="mx-auto flex max-w-7xl flex-col gap-3 px-6 py-6 text-sm md:flex-row md:items-center md:justify-between lg:px-10">
 
           <p className="text-slate-400">
-            © 2026{" "}
+            © {new Date().getFullYear()}{" "}
             <span className="font-semibold text-white">
               Canian Build Kenya Ltd
             </span>
