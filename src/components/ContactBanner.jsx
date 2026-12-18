@@ -92,7 +92,7 @@ export default function ContactBanner() {
             </span>
 
             {/* Heading */}
-            <h2 className="mt-8 text-5xl font-black leading-[1.05] text-white lg:text-6xl xl:text-7xl">
+            <h2 className="mt-8 text-5xl font-black leading-[1.05] text-white lg:text-6xl xl:text-4xl">
               Let's Build Kenya
               <span className="block bg-gradient-to-r from-[#E47C25] to-orange-300 bg-clip-text text-transparent">
                 Together.

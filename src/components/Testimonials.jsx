@@ -143,7 +143,7 @@ export default function Testimonials() {
           </div>
 
           {/* Heading */}
-          <h2 className="mt-5 text-5xl font-black leading-tight tracking-tight text-[#172B4D] lg:text-6xl">
+          <h2 className="mt-5 text-5xl font-black leading-tight tracking-tight text-[#172B4D] lg:text-4xl">
 
             What Our{" "}
 

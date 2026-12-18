@@ -88,7 +88,7 @@ export default function Hero() {
           </motion.div>
 
           {/* Heading */}
-          <h1 className="mt-8 text-5xl font-black leading-[1.05] tracking-tight text-[#172B4D] lg:text-7xl">
+          <h1 className="mt-8 text-5xl font-black leading-[1.05] tracking-tight text-[#172B4D] lg:text-4xl">
 
             One Digital Ecosystem
 

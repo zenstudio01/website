@@ -106,7 +106,7 @@ function TierSection({
               </p>
             </div>
 
-            <h2 className="mt-4 text-5xl font-black leading-tight text-[#172B4D] lg:text-6xl">
+            <h2 className="mt-4 text-5xl font-black leading-tight text-[#172B4D] lg:text-4xl">
 
               <span className={color}>
                 {title}
