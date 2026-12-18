@@ -2,16 +2,17 @@ import { motion } from "framer-motion";
 
 import {
   Quote,
-  Star,
   ArrowRight,
 } from "lucide-react";
+
+// Fictional examples; replace with approved customer feedback before presenting as real reviews.
+const portraitSheet = `${import.meta.env.BASE_URL}images/testimonials/kenyan-professionals.webp`;
 
 const testimonials = [
   {
     name: "James Mwangi",
     role: "Property Developer",
-    image:
-      "https://randomuser.me/api/portraits/men/32.jpg",
+    imagePosition: "0% 0%",
     message:
       "UNIT has transformed how we manage our construction projects. Everything from contractors to payments is organized in one place.",
   },
@@ -19,8 +20,7 @@ const testimonials = [
   {
     name: "Faith Wanjiru",
     role: "Civil Engineer",
-    image:
-      "https://randomuser.me/api/portraits/women/44.jpg",
+    imagePosition: "50% 0%",
     message:
       "KASKAZI helped me secure multiple verified construction projects within weeks. The platform is simple, transparent and trustworthy.",
   },
@@ -28,8 +28,7 @@ const testimonials = [
   {
     name: "Peter Ochieng",
     role: "Building Contractor",
-    image:
-      "https://randomuser.me/api/portraits/men/54.jpg",
+    imagePosition: "100% 0%",
     message:
       "Finding qualified workers used to take days. With KASKAZI I can hire verified professionals in minutes.",
   },
@@ -37,8 +36,7 @@ const testimonials = [
   {
     name: "Mercy Akinyi",
     role: "Property Manager",
-    image:
-      "https://randomuser.me/api/portraits/women/65.jpg",
+    imagePosition: "0% 100%",
     message:
       "UNIT gives us complete visibility over maintenance requests, budgets and tenant communication. It's become an essential tool.",
   },
@@ -46,8 +44,7 @@ const testimonials = [
   {
     name: "Brian Kiptoo",
     role: "Construction Supplier",
-    image:
-      "https://randomuser.me/api/portraits/men/75.jpg",
+    imagePosition: "50% 100%",
     message:
       "Our business receives more qualified leads because contractors can easily discover our products through the ecosystem.",
   },
@@ -55,8 +52,7 @@ const testimonials = [
   {
     name: "Sarah Njeri",
     role: "Architect",
-    image:
-      "https://randomuser.me/api/portraits/women/21.jpg",
+    imagePosition: "100% 100%",
     message:
       "Canian Build Kenya Ltd is creating exactly what Kenya's construction industry has been missing—a connected digital ecosystem.",
   },
@@ -135,7 +131,7 @@ export default function Testimonials() {
             <span className="h-[2px] w-10 bg-[#E47C25]" />
 
             <p className="text-sm font-bold uppercase tracking-[0.25em] text-[#E47C25]">
-              Testimonials
+              Example Testimonials
             </p>
 
             <span className="h-[2px] w-10 bg-[#E47C25]" />
@@ -145,44 +141,24 @@ export default function Testimonials() {
           {/* Heading */}
           <h2 className="mt-5 text-5xl font-black leading-tight tracking-tight text-[#172B4D] lg:text-4xl">
 
-            What Our{" "}
+            Meet the{" "}
 
             <span className="bg-gradient-to-r from-[#172B4D] via-[#243B64] to-[#E47C25] bg-clip-text text-transparent">
-              Clients Say
+              Professionals We Serve
             </span>
 
           </h2>
 
           {/* Description */}
           <p className="mx-auto mt-6 max-w-3xl text-lg leading-8 text-gray-600">
-            Trusted by professionals across Kenya's construction and
-            property management industries.
+            Illustrative profiles showcasing how UNIT and KASKAZI can support
+            Kenya's construction and property management professionals.
           </p>
 
-          {/* ================= RATING ================= */}
-          <div className="mt-8 flex items-center justify-center gap-2">
-
-            <div className="flex gap-1">
-
-              {[1, 2, 3, 4, 5].map((star) => (
-                <Star
-                  key={star}
-                  size={21}
-                  className="fill-[#E47C25] text-[#E47C25]"
-                />
-              ))}
-
-            </div>
-
-            <span className="ml-3 text-xl font-black text-[#172B4D]">
-              5.0
-            </span>
-
-            <span className="text-gray-500">
-              (Growing Community)
-            </span>
-
-          </div>
+          <p className="mx-auto mt-4 max-w-2xl text-sm text-slate-500">
+            These example testimonials use fictional personas and AI-generated
+            portraits. They are not verified customer reviews.
+          </p>
 
         </motion.div>
 
@@ -221,10 +197,9 @@ export default function Testimonials() {
           {/* Quote */}
           <p className="relative z-10 mx-auto max-w-4xl text-xl leading-9 text-slate-200 lg:text-2xl lg:leading-10">
 
-            "UNIT and KASKAZI are transforming how Kenya's construction
-            industry collaborates. From hiring verified professionals to
-            managing projects, everything becomes faster, safer and more
-            transparent."
+            UNIT and KASKAZI are designed to connect Kenya's construction
+            and property management industries, from hiring skilled
+            professionals to managing projects and daily operations.
 
           </p>
 
@@ -234,7 +209,7 @@ export default function Testimonials() {
             <div className="mx-auto mb-4 h-1 w-10 rounded-full bg-[#E47C25]" />
 
             <h3 className="text-xl font-black">
-              Canian Build Kenya Ltd Community
+              Our vision at Canian Build Kenya Ltd
             </h3>
 
           </div>
@@ -285,41 +260,23 @@ export default function Testimonials() {
                 {item.message}
               </p>
 
-              {/* Stars */}
-              <div className="mt-8 flex gap-1">
-
-                {[1, 2, 3, 4, 5].map((star) => (
-                  <Star
-                    key={star}
-                    size={17}
-                    className="fill-[#E47C25] text-[#E47C25]"
-                  />
-                ))}
-
-              </div>
-
               {/* Divider */}
               <div className="my-7 h-px bg-gray-100" />
 
               {/* User */}
               <div className="flex items-center gap-4">
 
-                <div className="relative">
-
-                  <img
-                    src={item.image}
-                    alt={item.name}
-                    className="h-14 w-14 rounded-full border-2 border-white object-cover shadow-md"
-                  />
-
-                  {/* Verified badge */}
-                  <div className="absolute -bottom-1 -right-1 flex h-5 w-5 items-center justify-center rounded-full bg-[#E47C25] text-white">
-                    <span className="text-[10px] font-black">
-                      ✓
-                    </span>
-                  </div>
-
-                </div>
+                <div
+                  role="img"
+                  aria-label={`Illustrative portrait for ${item.name}`}
+                  className="h-14 w-14 shrink-0 rounded-full border-2 border-white bg-slate-100 shadow-md"
+                  style={{
+                    backgroundImage: `url("${portraitSheet}")`,
+                    backgroundSize: "300% 200%",
+                    backgroundPosition: item.imagePosition,
+                    backgroundRepeat: "no-repeat",
+                  }}
+                />
 
                 <div>
 
@@ -384,7 +341,8 @@ export default function Testimonials() {
               Canian Build Kenya Ltd has a platform designed for you.
             </p>
 
-            <motion.button
+            <motion.a
+              href="#contact"
               whileHover={{
                 scale: 1.05,
                 y: -2,
@@ -402,7 +360,7 @@ export default function Testimonials() {
                 className="transition-transform group-hover:translate-x-1"
               />
 
-            </motion.button>
+            </motion.a>
 
           </div>
 
